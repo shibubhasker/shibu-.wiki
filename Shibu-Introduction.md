@@ -1,0 +1,5 @@
+
+PMP Certified Professional having over 16 years of extensive experience in Project Management, Network Engineering, Network Administration, Advanced knowledge end-to-end network landscape (route/switch, wireless, cloud, LAN/WAN, cellular, perimeter, security, and others.
+Design small to medium enterprise network architecture with high availability and redundancy, Plan, configure, and maintain Cisco Layer 2/3 network infrastructure, including Stack Wise setups, implement network segmentation using VLANs, trunking, routing protocols, and EtherChannel
+❖
+Engineering Procurement & Construction (EPC), Risk Management, Client Relationship Management Reporting & Documentation, Budget & Resource Management, Project & Delivery Management, Risk Strategies, Tender Estimation & Management, Cross- Functional Coordination, Stakeholder Management, Procurement Management, Conflict Management, Tendering (RFQ, RFI, RFX, RFP) Expert for Oi
